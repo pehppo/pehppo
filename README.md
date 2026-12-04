@@ -21,42 +21,13 @@ Sou estudante de Sistemas de Informação e trabalho com dados e automação na 
 
 ## Projetos em destaque
 
-<table>
-  <tr>
-    <td width="45%" valign="middle">
-      <a href="https://github.com/pehppo/pipeline-tarifas-aneel">
-        <img src="https://raw.githubusercontent.com/pehppo/pipeline-tarifas-aneel/main/reports/img/evolucao_tarifa_residencial.png" width="100%" alt="Evolução da tarifa residencial">
-      </a>
-    </td>
-    <td width="55%" valign="top">
-      <h3><a href="https://github.com/pehppo/pipeline-tarifas-aneel">⚡ Pipeline ETL de tarifas de energia</a></h3>
-      Dados abertos da ANEEL, do download ao relatório: limpeza do formato brasileiro, checagens de qualidade, warehouse em DuckDB, modelos SQL e testes automatizados.
-      <br><br>
-      <b>Resultado:</b> a tarifa residencial mediana subiu 117% entre 2011 e 2026, com a queda de 2013 e a alta de 2015 visíveis na série.
-      <br><br>
-      <code>Python</code> <code>pandas</code> <code>DuckDB</code> <code>SQL</code> <code>pytest</code> <code>GitHub&nbsp;Actions</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="45%" valign="middle">
-      <a href="https://github.com/pehppo/analise-sql-ecommerce">
-        <img src="https://raw.githubusercontent.com/pehppo/analise-sql-ecommerce/main/img/entrega_vs_nota.png" width="100%" alt="Prazo de entrega x nota da avaliação">
-      </a>
-    </td>
-    <td width="55%" valign="top">
-      <h3><a href="https://github.com/pehppo/analise-sql-ecommerce">📊 Análise SQL de KPIs de e-commerce</a></h3>
-      96 mil pedidos reais analisados em SQL: KPIs mensais, coorte de retenção, segmentação RFM e curva ABC, com CTEs e window functions.
-      <br><br>
-      <b>Resultado:</b> com mais de 7 dias de atraso, a nota média do cliente cai de 4,28 para 1,69, e só 3% dos clientes voltam a comprar.
-      <br><br>
-      <code>SQL</code> <code>CTEs</code> <code>window&nbsp;functions</code> <code>DuckDB</code> <code>Python</code>
-    </td>
-  </tr>
-</table>
-
-**Outros projetos**
-
-- 💹 [Dashboard de investimentos](https://github.com/pehppo/dashboard-investimentos): aplicação web para controlar renda fixa e variável, com cotações em tempo real, taxas do Banco Central e um assistente de aportes com IA (Next.js, TypeScript, Supabase e Gemini).
+<p align="center">
+  <a href="https://github.com/pehppo/pipeline-tarifas-aneel"><img src="assets/card-tarifas.svg" width="49%" alt="Pipeline ETL de tarifas de energia — Python, pandas, DuckDB, SQL"></a>
+  <a href="https://github.com/pehppo/analise-sql-ecommerce"><img src="assets/card-ecommerce.svg" width="49%" alt="Análise SQL de KPIs de e-commerce — SQL, CTEs, window functions"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/pehppo/dashboard-investimentos"><img src="assets/card-investimentos.svg" width="49%" alt="Dashboard de investimentos — Next.js, TypeScript, Supabase, Gemini"></a>
+</p>
 
 ## Ferramentas
 

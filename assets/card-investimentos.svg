@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Dashboard de investimentos">
+  <style>
+    .brilho { animation: brilho 6s ease-in-out infinite; }
+    @keyframes brilho { 0%, 100% { opacity: .35; } 50% { opacity: .9; } }
+    .linha { stroke-dasharray: 320; stroke-dashoffset: 320; animation: desenha 8s ease-in-out infinite; }
+    @keyframes desenha { 0% { stroke-dashoffset: 320; opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .brilho, .linha { animation: none; opacity: 1; stroke-dashoffset: 0; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#14263d"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#257de0"/><stop offset="1" stop-color="#00b894"/></linearGradient>
+    <clipPath id="forma"><rect x="1" y="1" width="598" height="338" rx="18"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="598" height="338" rx="18" fill="url(#bg)" stroke="#24405f" stroke-width="2"/>
+  <rect class="brilho" x="1" y="1" width="598" height="5" fill="url(#acc)" clip-path="url(#forma)"/>
+  <text x="36" y="52" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#00b894">APLICAÇÃO WEB · IA</text>
+  <text x="36" y="96" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#ffffff"><tspan x="36" dy="0">Dashboard de</tspan><tspan x="36" dy="38">investimentos</tspan></text>
+  <text x="36" y="180" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#9fb4cf"><tspan x="36" dy="0">Renda fixa e variável num só lugar,</tspan><tspan x="36" dy="24">com cotações em tempo real e um</tspan><tspan x="36" dy="24">assistente de aportes com IA.</tspan></text>
+  <text x="564" y="110" text-anchor="end" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="url(#acc)">3 APIs</text>
+  <text x="564" y="138" text-anchor="end" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8aa3c2"><tspan x="564" dy="0">cotações, Banco Central</tspan><tspan x="564" dy="20">e Gemini integrados</tspan></text>
+  
+  <rect x="36" y="279" width="78" height="30" rx="15" fill="#1d3352" stroke="#2c4a70"/><text x="75" y="300" text-anchor="middle" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#c9d6e8">Next.js</text>
+  <rect x="122" y="279" width="104" height="30" rx="15" fill="#1d3352" stroke="#2c4a70"/><text x="174" y="300" text-anchor="middle" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#c9d6e8">TypeScript</text>
+  <rect x="234" y="279" width="87" height="30" rx="15" fill="#1d3352" stroke="#2c4a70"/><text x="278" y="300" text-anchor="middle" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#c9d6e8">Supabase</text>
+  <rect x="329" y="279" width="70" height="30" rx="15" fill="#1d3352" stroke="#2c4a70"/><text x="364" y="300" text-anchor="middle" font-family="'DM Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#c9d6e8">Gemini</text>
+</svg>
