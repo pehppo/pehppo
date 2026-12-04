@@ -29,10 +29,6 @@ Sou estudante de Sistemas de Informação e trabalho com dados e automação na 
   <a href="https://github.com/pehppo/dashboard-investimentos"><img src="assets/card-investimentos.svg" width="49%" alt="Dashboard de investimentos — Next.js, TypeScript, Supabase, Gemini"></a>
 </p>
 
-<p align="center">
-  <a href="https://pipeline-tarifas-aneel.streamlit.app/"><b>▶ Abrir o app das tarifas de energia</b></a>
-</p>
-
 ## Ferramentas
 
 **Dados**
