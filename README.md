@@ -22,11 +22,15 @@ Sou estudante de Sistemas de Informação e trabalho com dados e automação na 
 ## Projetos em destaque
 
 <p align="center">
-  <a href="https://github.com/pehppo/pipeline-tarifas-aneel"><img src="assets/card-tarifas.svg" width="49%" alt="Pipeline ETL de tarifas de energia — Python, pandas, DuckDB, SQL"></a>
+  <a href="https://github.com/pehppo/pipeline-tarifas-aneel"><img src="assets/card-tarifas.svg" width="49%" alt="Pipeline ETL de tarifas de energia — Python, DuckDB, SQL, Streamlit, pytest"></a>
   <a href="https://github.com/pehppo/analise-sql-ecommerce"><img src="assets/card-ecommerce.svg" width="49%" alt="Análise SQL de KPIs de e-commerce — SQL, CTEs, window functions"></a>
 </p>
 <p align="center">
   <a href="https://github.com/pehppo/dashboard-investimentos"><img src="assets/card-investimentos.svg" width="49%" alt="Dashboard de investimentos — Next.js, TypeScript, Supabase, Gemini"></a>
+</p>
+
+<p align="center">
+  <a href="https://pipeline-tarifas-aneel.streamlit.app/"><b>▶ Abrir o app das tarifas de energia</b></a>
 </p>
 
 ## Ferramentas
@@ -58,6 +62,8 @@ Sou estudante de Sistemas de Informação e trabalho com dados e automação na 
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/googleappsscript" height="40" alt="Apps Script"><br><sub>Apps Script</sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git"><br><sub>Git</sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="40" alt="GitHub Actions"><br><sub>GitHub&nbsp;Actions</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" height="40" alt="pytest"><br><sub>pytest</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="40" alt="Streamlit"><br><sub>Streamlit</sub></td>
   </tr>
 </table>
 
